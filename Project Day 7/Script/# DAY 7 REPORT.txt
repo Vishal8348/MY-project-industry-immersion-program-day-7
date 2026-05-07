@@ -1,0 +1,188 @@
+# DAY 7 REPORT  
+## ADVANCED MASTERY: TIME-SERIES, A/B TESTS, RFM, AND INTERACTIVE DASHBOARDS
+
+---
+
+# Submitted By
+**Vishal Panwar**
+
+---
+
+# Objective
+
+The objective of this project was to learn advanced data analytics concepts including:
+
+- Time-Series Forecasting
+- Trend and Seasonality Detection
+- A/B Testing and Hypothesis Testing
+- Customer Segmentation using RFM Analysis
+- Market Basket Analysis
+- Interactive Dashboarding using Plotly
+
+---
+
+# Tools & Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- SciPy
+- Mlxtend
+- Plotly
+
+---
+
+# SECTION 1: TIME-SERIES FORECASTING
+
+## Task Performed
+
+- Created daily registration dataset
+- Applied 7-Day Moving Average
+- Forecasted next-day registrations
+- Identified weekday-wise registration trends
+- Visualized trend using line charts
+
+## Key Concepts Learned
+
+- Trend Analysis
+- Rolling Window
+- Moving Average
+- Seasonality Detection
+- Forecasting Basics
+
+## Output
+
+- Trend Line Graph
+- Daily Registration Forecast
+- Day-wise Average Registrations
+
+---
+
+# SECTION 2: A/B TESTING & HYPOTHESIS TESTING
+
+## Task Performed
+
+- Generated two signup groups:
+  - Old Page
+  - New Page
+- Applied Independent T-Test
+- Calculated:
+  - T-Statistic
+  - P-Value
+- Evaluated statistical significance
+
+## Key Concepts Learned
+
+- Null Hypothesis
+- Alternative Hypothesis
+- P-Value
+- Statistical Significance
+- Decision Making with Data
+
+## Output
+
+- A/B Distribution Graph
+- Statistical Decision based on P-Value
+
+---
+
+# SECTION 3: RFM CUSTOMER SEGMENTATION
+
+## Task Performed
+
+Calculated:
+
+- Recency
+- Frequency
+- Monetary Value
+
+Generated RFM Scores from 1 to 5.
+
+## Key Concepts Learned
+
+- Customer Segmentation
+- Customer Value Analysis
+- Purchase Behavior Analysis
+
+## Output
+
+- RFM Table
+- Customer Segmentation Scatter Plot
+
+---
+
+# SECTION 4: MARKET BASKET ANALYSIS
+
+## Task Performed
+
+- Performed One-Hot Encoding
+- Generated Frequent Itemsets
+- Applied Association Rules
+- Calculated:
+  - Support
+  - Confidence
+  - Lift
+
+## Key Concepts Learned
+
+- Association Rule Mining
+- Cross-Selling Strategy
+- Recommendation Systems
+
+## Output
+
+- Basket Matrix
+- Association Rules Table
+
+---
+
+# SECTION 5: INTERACTIVE DASHBOARD
+
+## Task Performed
+
+- Built Interactive Plotly Dashboard
+- Created dynamic registration trend visualization
+
+## Key Concepts Learned
+
+- Interactive Business Intelligence
+- Dynamic Visualization
+- Dashboard Analytics
+
+## Output
+
+- Interactive Dashboard Chart
+
+---
+
+# Challenges Faced
+
+| Issue | Solution |
+|---|---|
+| mlxtend library not found | Installed using pip install mlxtend |
+| Pandas applymap error | Replaced code with compatible encoding method |
+| Warning messages during execution | Ignored warnings using warnings.filterwarnings('ignore') |
+
+---
+
+# Final Outcome
+
+Successfully completed advanced analytics tasks including:
+
+- Forecasting
+- Statistical Testing
+- Customer Segmentation
+- Recommendation Analysis
+- Dashboard Visualization
+
+This project improved practical understanding of business analytics and real-world data science workflows.
+
+---
+
+# Conclusion
+
+Day 7 focused on advanced analytical techniques used in modern businesses for forecasting, experimentation, customer analysis, recommendation systems, and dashboard reporting.
+
+The project provided hands-on experience with statistical analysis, machine learning concepts, and interactive data visualization.
+
